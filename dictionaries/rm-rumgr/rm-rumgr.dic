@@ -1,4 +1,4 @@
-160903
+160952
 'okina/T
 'okinas/T
 3D/T
@@ -1731,6 +1731,7 @@ Hongkongais/OT
 Hongkongaisa/OT
 Hongkongaisas/OT
 Hopla/OT
+Hormuz/OT
 Hosea/OT
 Hostettler/O
 Huawei/O
@@ -2258,12 +2259,22 @@ Madrilens/T
 Madulain/T
 Magdalena
 Magonza/T
+Magreb/T
+Magrebin/T
+Magrebina/T
+Magrebinas/T
+Magrebins/T
 Maiavilla/T
 Maillard
 Maissen
 Maja
+Malacca/T
 Maladers/T
 Malaisia/T
+Malaisian/T
+Malaisiana/T
+Malaisianas/T
+Malaisians/T
 Malans/T
 Malawi/T
 Malawian/T
@@ -2706,6 +2717,10 @@ Ortenstein-Val/OT
 Osiris/OT
 Osman/OT
 Osmans/OT
+Osset/OT
+Osseta/OT
+Ossetas/OT
+Ossets/OT
 Ossezia/OT
 Ost/OT
 Ostfris/OT
@@ -3430,6 +3445,10 @@ Singalais/T
 Singalaisa/T
 Singalaisas/T
 Singapur/T
+Singapurian/T
+Singapuriana/T
+Singapurianas/T
+Singapurians/T
 Singspiel/T
 Sinti/T
 Sintiza/T
@@ -17735,6 +17754,8 @@ biquintil/T
 biquintils/T
 birbant/T
 birbants/T
+birchermüesli/T
+birchermüeslis/T
 birman/T
 biro/T
 birocrat/T
@@ -31226,8 +31247,12 @@ copyright/T
 copyrights/T
 cor/T
 coracoiditis/T
+coral/T
+corala/T
+coralas/T
 coralina/T
 coralinas/T
+corals/T
 corbicula/T
 corbiculas/T
 corc/T
@@ -32312,6 +32337,8 @@ crennà/T
 creol/T
 creola/T
 creolas/T
+creolistica/T
+creolisticas/T
 creols/T
 creond/T
 crep/T
@@ -62266,6 +62293,9 @@ gadget/T
 gadolinium/T
 gadoliniums/T
 gaelic/T
+gaelica/T
+gaelicas/T
+gaelics/T
 gaffergnada/T
 gaffergnadas/T
 gaffergnads/T
@@ -63574,6 +63604,8 @@ ghignas/T
 ghignus/T
 ghignusa/T
 ghignusas/T
+ghinco/T
+ghincos/T
 ghinseng/T
 ghinsengs/T
 ghirlanda/T
@@ -64138,8 +64170,6 @@ gingerol/T
 gingerols/T
 gingins/T
 gingivitis/T
-ginkgo/T
-ginkgos/T
 ginodiezia/T
 gins/T
 giog/T
@@ -75487,6 +75517,9 @@ irlandais/OT
 irlandaisa/OT
 irlandaisas/OT
 iro/OT
+irocais/OT
+irocaisa/OT
+irocaisas/OT
 ironia/OT
 ironias/OT
 ironic/OT
@@ -80421,6 +80454,10 @@ magra/T
 magradad/T
 magradads/T
 magras/T
+magrebin/T
+magrebina/T
+magrebinas/T
+magrebins/T
 magrezza/T
 magrezzas/T
 magugl/T
@@ -80677,10 +80714,10 @@ malaica/T
 malaicas/T
 malaics/T
 malaise/T
-malaisic/T
-malaisica/T
-malaisicas/T
-malaisics/T
+malaisian/T
+malaisiana/T
+malaisianas/T
+malaisians/T
 malamain/T
 malamiaivel/T
 malamiaivels/T
@@ -92366,6 +92403,10 @@ occupà/OPT
 occurrenza/OT
 occurrenzas/OT
 ocean/OT
+oceanic/OT
+oceanica/OT
+oceanicas/OT
+oceanics/OT
 oceanograf/OT
 oceanografa/OT
 oceanografas/OT
@@ -100187,6 +100228,8 @@ pilavs/T
 pilesch/T
 pileschs/T
 pilon/T
+pilona/T
+pilonas/T
 pilons/T
 pilorus/T
 pilot-instructur/T
@@ -100460,6 +100503,7 @@ piriziun/T
 piriziuns/T
 pirla/T
 pirlas/T
+piro/T
 piroc/T
 piroclastic/T
 piroclastica/T
@@ -100507,6 +100551,7 @@ piromania/T
 piromans/T
 pirop/T
 pirops/T
+piros/T
 pirotecnic/T
 pirotecnica/T
 pirotecnicas/T
@@ -102617,6 +102662,7 @@ pomadiseschias/T
 pomadisond/T
 pomadisà/T
 pomai/T
+pomchip/T
 pomchips/T
 pomelo/T
 pomfrit/T
@@ -102632,7 +102678,6 @@ pompeianas/T
 pompeians/T
 pompon/T
 pompons/T
-pomtgips/T
 pon/T
 ponapean/T
 poncho/T
@@ -108838,8 +108883,6 @@ punivas/T
 puniziun/T
 puniziuns/T
 punk/T
-punkrock/T
-punkrocks/T
 punks/T
 punna/T
 punnas/T
@@ -131960,6 +132003,10 @@ sinfonics/T
 sinfonietta/T
 sinfoniettas/T
 singalais/T
+singapurian/T
+singapuriana/T
+singapurianas/T
+singapurians/T
 single/T
 singles/T
 singletrail/T
@@ -150609,6 +150656,8 @@ tortas/T
 tortezza/T
 tortezzas/T
 torticollis/T
+tortiglia/T
+tortiglias/T
 tortricid/T
 tortricids/T
 torts/T
